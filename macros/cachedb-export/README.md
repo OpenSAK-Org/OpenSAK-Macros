@@ -1,10 +1,9 @@
 # Export to CacheDB (beta)
 
 > **🧪 Beta version.** This macro is new and still being tested with
-> CacheDB. Check the result on your phone before you rely on it, keep
-> your GSAK or OpenSAK data as the master copy, and see the
-> [known issue with large databases](#large-databases-known-issue).
-> Please report problems (see the repository's README).
+> CacheDB. Check the result on your phone before you rely on it, and keep
+> your GSAK or OpenSAK data as the master copy. Please report problems
+> (see the repository's README).
 
 Writes OpenSAK databases as a GSAK backup ZIP that the Android app
 CacheDB can import, so you can take your caches offline on your phone:
@@ -36,7 +35,9 @@ no longer needs them to import a backup, so the macro leaves them out.
 Each database is written in turn to the macro's own database
 (`opensak.macro_db()`), a file `cachedb-export.db3` next to the macro
 file, and added to the ZIP as `<database>/sqlite.db3` before the next
-database replaces it. The macro's folder must be writable for macros
+database replaces it. After each database the file is emptied and
+compacted (`opensak.maintenance.compact()`), so every database goes into
+the ZIP at its own size and the file stays small between runs. The macro's folder must be writable for macros
 (**Settings → Folder permissions**, or allow it when OpenSAK asks), and
 so must the folder the ZIP goes to. The databases you export are only
 read; nothing in them is changed.
@@ -90,30 +91,26 @@ folder, the default for the ZIP, needs no approval.
 - `file_name`: the ZIP's name (default `CacheDB.zip`); `{date}` = today
 - `overwrite`: `yes` (default) replaces an existing ZIP
 
-### Large databases (known issue)
+### Large databases
 
 The caches are exported in batches of 2000, with a progress bar you can
 cancel. A cancelled export writes no ZIP.
 
-> **⚠️ Known issue in version 0.1: the work database only grows.** Every
-> database is written to the same work file (`cachedb-export.db3`), and
-> that file never gets smaller: when a smaller database follows a larger
-> one, the space the larger one used stays in the file as empty pages.
-> So the file keeps the size of the largest database exported so far,
-> also from earlier runs, and **every database after it goes into the ZIP
-> at that size**. Several databases together can pass the 4 GB limit of
-> a ZIP although they are much smaller (*"the files are larger than 4 GB
-> together"*). The empty pages are not cleared either, so they can still
-> hold data of the earlier database.
->
-> Macros can't shrink the file yet (OpenSAK doesn't let them run
-> `VACUUM` on it). Until then:
-> - Export large databases on their own, one per ZIP, or with fewer
->   **Logs per cache**.
-> - In a ZIP with several databases, put only small ones together.
-> - To start again with a small file, close OpenSAK and delete
->   `cachedb-export.db3` next to the macro file; the next run creates it
->   again.
+The work file (`cachedb-export.db3`) is compacted after every database
+with `opensak.maintenance.compact()`
+([OpenSAK #1413](https://github.com/OpenSAK-Org/OpenSAK/pull/1413)). So
+each database goes into the ZIP at its own size, without empty pages
+that could still hold data of the database before it. A ZIP can hold
+4 GB in all (`zip_files()`): put very large databases in a ZIP of their
+own, or lower **Logs per cache**.
+
+> **An OpenSAK 1.24 beta without `opensak.maintenance`** can't compact
+> the file. The macro still runs and says so at the end, but the file
+> then keeps the size of the largest database exported so far (also from
+> earlier runs), and every database after it goes into the ZIP at that
+> size. With such a version, export large databases on their own, or
+> close OpenSAK and delete `cachedb-export.db3` next to the macro file
+> to start again with a small one.
 
 ## What is exported
 

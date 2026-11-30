@@ -36,6 +36,11 @@ The ZIP is built in OpenSAK's temp folder and moved to the chosen folder
 only when it is complete, so a cancelled or failed run leaves no half
 backup there (and an existing ZIP as it was).
 
+After each database, its tables are dropped and the macro's database is
+compacted with opensak.maintenance.compact("macro") (OpenSAK #1413), so
+the next one starts in an empty file. Without that function the macro
+still runs, but the work file keeps the size of the largest database.
+
 Version 0.1: needs macro API 6 (OpenSAK 1.24: opensak.zip_files() with
 append), so it does not run before the first 1.24 beta.
 ]]
@@ -523,6 +528,33 @@ local VIEWS = {
     { "WayAll", "select *,waypoints.rowid as rowid from Waypoints left join waymemo on waypoints.cparent = waymemo.cparent and waypoints.ccode = waymemo.ccode" },
 }
 
+-- ── The work database ───────────────────────────────────────────────────────
+
+-- opensak.maintenance.compact() (OpenSAK #1413) can VACUUM the macro's own
+-- database; SQL VACUUM is refused to macros. Without it the work file only
+-- grows (see the README). (OpenSAK's functions are Python objects, whose
+-- Lua type is userdata, so only their presence is checked.)
+local CAN_COMPACT = opensak.maintenance ~= nil and opensak.maintenance.compact ~= nil
+local compact_problems = {}
+
+-- Drops the export's tables and views from the macro's database and, where
+-- OpenSAK can, compacts it: the next database then starts in an empty file,
+-- goes into the ZIP at its own size, and no free page keeps data of the
+-- previous one. Compacting an emptied file is quick.
+local function clear_work_db()
+    for _, v in ipairs(VIEWS) do sql("DROP VIEW IF EXISTS macro." .. v[1]) end
+    for i = #TABLES, 1, -1 do sql("DROP TABLE IF EXISTS macro." .. TABLES[i][1]) end
+    sql("DROP TABLE IF EXISTS macro.Custom")
+    if not CAN_COMPACT then return end
+    -- force: compact also below OpenSAK's 10 MB / 5 % thresholds, so no
+    -- free page is left over.
+    local r = opensak.maintenance.compact("macro", { force = true })
+    local m = r and r.macro
+    if m and m.status ~= "done" then
+        compact_problems[#compact_problems + 1] = m.status .. (m.error and (": " .. m.error) or "")
+    end
+end
+
 -- ── One database ────────────────────────────────────────────────────────────
 
 -- The caches to export, by OpenSAK id: temp.cdb_sel(id).
@@ -547,8 +579,8 @@ local function select_caches(src, only_filter)
 end
 
 -- Writes database *name* (the index-th of the ZIP) into the macro's
--- database, replacing its tables. Returns the row counts, or nil when
--- cancelled.
+-- database, emptied by clear_work_db() before. Returns the row counts, or
+-- nil when cancelled.
 local function export_database(name, index, p)
     local src, comp = "main", "companion"
     if name ~= ACTIVE then
@@ -556,9 +588,6 @@ local function export_database(name, index, p)
         comp = src .. "_companion"
     end
 
-    for _, v in ipairs(VIEWS) do sql("DROP VIEW IF EXISTS macro." .. v[1]) end
-    for i = #TABLES, 1, -1 do sql("DROP TABLE IF EXISTS macro." .. TABLES[i][1]) end
-    sql("DROP TABLE IF EXISTS macro.Custom")
     for _, t in ipairs(TABLES) do sql("CREATE TABLE macro." .. t[1] .. " " .. t[2]) end
     for _, q in ipairs(UNIQUE_INDEXES) do sql(q) end
     sql("PRAGMA macro.user_version = " .. GSAK_USER_VERSION)
@@ -615,19 +644,25 @@ local started = os.time()
 local db = opensak.macro_db()
 local p = opensak.progress("Export to CacheDB", #DATABASES)
 local reports = {}
+-- Also empties what an earlier run, cancelled or failed, left behind.
+-- (No opensak.transaction() in this macro: compact() is refused inside one.)
+clear_work_db()
 for index, name in ipairs(DATABASES) do
     local counts = export_database(name, index, p)
     if not counts then
         p:close()
+        clear_work_db()
         print("Cancelled: no ZIP written. Run the macro again.")
         return
     end
     local folder = folder_name(name, index)
     -- The first database starts a new work ZIP, the others are added to it.
-    -- (Not inside opensak.transaction(): the macro uses none.)
     opensak.zip_files(WORK_ZIP, { { path = db, name = folder .. "/sqlite.db3" } },
                       { overwrite = index == 1, append = index > 1 })
     reports[#reports + 1] = { name = name, folder = folder, counts = counts }
+    -- Compacted after each database, so the work file doesn't stay at the
+    -- size of the largest one (nor between runs).
+    clear_work_db()
 end
 p:close()
 
@@ -657,6 +692,15 @@ for _, r in ipairs(reports) do
     if c.Logs ~= c.LogMemo or c.Waypoints ~= c.WayMemo then
         print("    Warning: Logs/LogMemo or Waypoints/WayMemo row counts differ.")
     end
+end
+if not CAN_COMPACT then
+    print("Note: this OpenSAK can't compact the macro's database (opensak.maintenance), "
+          .. "so cachedb-export.db3 keeps the size of the largest database exported. "
+          .. "See the README.")
+elseif #compact_problems > 0 then
+    print("Warning: compacting cachedb-export.db3 didn't work ("
+          .. table.concat(compact_problems, "; ") .. "); a database after a larger one "
+          .. "may be in the ZIP at the larger size.")
 end
 print("Copy the ZIP to the phone and import it in CacheDB.")
 print("Beta version: please check the caches in CacheDB and report problems.")
