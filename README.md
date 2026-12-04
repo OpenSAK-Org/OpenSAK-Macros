@@ -78,6 +78,10 @@ fill in the header and the README, and open a pull request.
 Never used git? [Sharing a macro with the GitHub website](docs/github-website-guide.md)
 walks you through it step by step, in the browser only.
 
+Writing a macro with an AI agent (Claude Code, Codex, Copilot, …)? Point it
+to [AGENTS.md](AGENTS.md): the rules and pitfalls that make AI-written
+macros work and pass review.
+
 ## License
 
 Everything in this repository is licensed under the [MIT License](LICENSE).
