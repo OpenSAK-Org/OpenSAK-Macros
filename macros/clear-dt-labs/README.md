@@ -24,8 +24,11 @@ be restored to 1/1 and this macro will need running again.
    cleared.
 2. Set a filter if only certain caches are to be updated
 3. Run the macro from **Macros → Macro manager…**.
+4. Alternatively for 1-3, it can be run headless from command line when it will update all Lab
+   caches in the specified database
 
 ## Changes
 
+- 1.2 — add headless item to header
 - 1.1 — minor changes following review
 - 1.0 — first version
