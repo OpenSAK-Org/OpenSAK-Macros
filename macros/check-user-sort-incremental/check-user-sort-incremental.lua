@@ -1,10 +1,11 @@
 -- OpenSAK Macro
--- Name: check-user-sort-incremental
--- Author: Ian Cole
--- Version: 1.0
+-- Name: Check UserSort is 1 to N
+-- Author: ianwok
+-- Version: 1.1
 -- Requires-API: 3
 -- Description: Checks that user_sort field is sequential starting at 1
 -- Permissions: none
+-- Headless: yes
 --
 -- Remove filter and sort by user_sort in ascending order
 opensak.clear_filter()

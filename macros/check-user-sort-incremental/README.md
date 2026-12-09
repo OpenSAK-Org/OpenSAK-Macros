@@ -16,7 +16,6 @@ in GSAK and then reimport of the database into OpenSAK.
 Note that any filter that is set prior to running the macro is removed. It is not restored so that
 the erroneous cache can be shown as the selected one
 
-
 ## What it needs
 
 - OpenSAK with macro API version 3 or newer
@@ -30,4 +29,5 @@ the erroneous cache can be shown as the selected one
 
 ## Changes
 
+- 1.1 — add headless line to header
 - 1.0 — first version
