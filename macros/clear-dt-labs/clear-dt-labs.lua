@@ -1,10 +1,11 @@
 -- OpenSAK Macro
 -- Name: Clear D/T ratings of lab caches
--- Author: Ian Cole
--- Version: 1.1
+-- Author: ianwok
+-- Version: 1.2
 -- Requires-API: 3
 -- Description: Clears the D/T ratings of lab caches within the current filter
 -- Permissions: write
+-- Headless: yes
 
 -- This macro clears the difficulty and terrain ratings of all Lab caches in the current filter
 
