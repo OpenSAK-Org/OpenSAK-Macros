@@ -1,10 +1,11 @@
 -- OpenSAK Macro
 -- Name: set-owner-id
--- Author: Ian Cole
--- Version: 1.0
+-- Author: ianwok
+-- Version: 1.1
 -- Requires-API: 3
 -- Description: Sets the Owner ID field of caches in the current database for a specified Owner name.
 -- Permissions: write
+-- Headless: no
 
 local msg = ""
 local values, button = opensak.form{
