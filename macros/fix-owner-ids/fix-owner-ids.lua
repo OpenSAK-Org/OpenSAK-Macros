@@ -1,10 +1,11 @@
 -- OpenSAK Macro
--- Name: fix-owner-ids
--- Author: Ian Cole
--- Version: 1.3
+-- Name: Fill in missing OwnerIDs 
+-- Author: ianwok
+-- Version: 1.4
 -- Requires-API: 3
 -- Description: Sets the Owner ID field of caches, where it is currently null or zero
 -- Permissions: write
+-- Headless: no
 
 local names, current = {}, nil
 for _, db in ipairs(opensak.databases()) do

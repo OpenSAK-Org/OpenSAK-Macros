@@ -32,7 +32,8 @@ permission.
 
 ## Changes
 
-- 1.0 — first version
-- 1.1 — Correct permissions
-- 1.2 — Further permission correction and changes following review
+- 1.4 — Add headless item to header
 - 1.3 — Ensure ony entries in reference database that have populated IDs are used
+- 1.2 — Further permission correction and changes following review
+- 1.1 — Correct permissions
+- 1.0 — first version
