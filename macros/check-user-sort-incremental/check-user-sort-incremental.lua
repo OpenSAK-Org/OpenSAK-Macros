@@ -1,7 +1,7 @@
 -- OpenSAK Macro
 -- Name: Check UserSort is 1 to N
 -- Author: ianwok
--- Version: 1.1
+-- Version: 1.2
 -- Requires-API: 3
 -- Description: Checks that user_sort field is sequential starting at 1
 -- Permissions: none

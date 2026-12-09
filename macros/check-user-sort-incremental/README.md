@@ -26,8 +26,11 @@ the erroneous cache can be shown as the selected one
 1. In OpenSAK select a database within which UserSort is to be checked (this database should be
    a database of Finds where the UserSort field stores the "find number").
 2. Run the macro from **Macros → Macro manager…**.
+3. As as alternative to 1-2, it can be run headless from the command specifiying the required database   
+   with the --db argument
 
 ## Changes
 
+- 1.2 — add clarification regarding headless use 
 - 1.1 — add headless line to header
 - 1.0 — first version
