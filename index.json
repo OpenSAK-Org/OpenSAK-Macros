@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "repository": "https://github.com/OpenSAK-Org/OpenSAK-Macros",
-  "commit": "6b26d4b3ca1243184cf193a34f5d17b97bfd5423",
-  "generated": "2026-12-09T16:53:34Z",
+  "commit": "72169eda2b3b72f6910d744a523b6165ede0776d",
+  "generated": "2026-12-10T04:31:24Z",
   "macros": [
     {
       "id": "ask-ai-earthcache",
@@ -25,13 +25,13 @@
           "path": "macros/ask-ai-earthcache/README.md",
           "size": 4081,
           "sha256": "bb3a8711af32a0f43a70c99c44199c18a331641f60e06eae1e4825693b11e216",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/ask-ai-earthcache/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/ask-ai-earthcache/README.md"
         },
         {
           "path": "macros/ask-ai-earthcache/ask-ai-earthcache.lua",
           "size": 15350,
           "sha256": "1f2b8d15cd7f8427aba4000080fb81308509fe0e0e7579c3b0f3348310fcee1d",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/ask-ai-earthcache/ask-ai-earthcache.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/ask-ai-earthcache/ask-ai-earthcache.lua"
         }
       ],
       "versions": [
@@ -96,13 +96,13 @@
           "path": "macros/attribute-find-calendar/README.md",
           "size": 2027,
           "sha256": "9ae6b8619c74464a493a86902cc21ec83ce92a53f14aa8f17bcb765a8d4ceec1",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/attribute-find-calendar/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/attribute-find-calendar/README.md"
         },
         {
           "path": "macros/attribute-find-calendar/attribute-find-calendar.lua",
           "size": 9194,
           "sha256": "18d2a390de25f14d5081c53eb29552ad3087ee26496e226f441a8b37a55ee553",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/attribute-find-calendar/attribute-find-calendar.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/attribute-find-calendar/attribute-find-calendar.lua"
         }
       ],
       "versions": [
@@ -150,13 +150,13 @@
           "path": "macros/check-user-sort-incremental/README.md",
           "size": 1571,
           "sha256": "349739a4e1fc20704566ea96d1b0c4ad1843042fe9fc1dd5b375cbb5b41bff9a",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/check-user-sort-incremental/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/check-user-sort-incremental/README.md"
         },
         {
           "path": "macros/check-user-sort-incremental/check-user-sort-incremental.lua",
           "size": 1051,
           "sha256": "85be9a415101f4d38a3118522f9ac8dcf00250f46f63ce4d4c1e4cccdea409dc",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/check-user-sort-incremental/check-user-sort-incremental.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/check-user-sort-incremental/check-user-sort-incremental.lua"
         }
       ],
       "versions": [
@@ -238,13 +238,13 @@
           "path": "macros/clear-dt-labs/README.md",
           "size": 1310,
           "sha256": "cfabfee224ca8b92ef4e0e70ca667e4fa0bc91145052ffefe02c4d45fb65e170",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/clear-dt-labs/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/clear-dt-labs/README.md"
         },
         {
           "path": "macros/clear-dt-labs/clear-dt-labs.lua",
           "size": 962,
           "sha256": "af51936eb2fb64632f36f6ade668b429d0bc87f9b0440e7664b368c188fa2089",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/clear-dt-labs/clear-dt-labs.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/clear-dt-labs/clear-dt-labs.lua"
         }
       ],
       "versions": [
@@ -326,13 +326,13 @@
           "path": "macros/demo-db/README.md",
           "size": 4971,
           "sha256": "e882f55a871fe8b745f62c90cd988e97948d0a92ec7c551f8f624003f003a2c2",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/demo-db/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/demo-db/README.md"
         },
         {
           "path": "macros/demo-db/demo-db.lua",
           "size": 23764,
           "sha256": "7e44af718e04abe332703295f403d57c99f2ab7c050e4a8f3cdb10901a57eead",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/demo-db/demo-db.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/demo-db/demo-db.lua"
         }
       ],
       "versions": [
@@ -380,13 +380,13 @@
           "path": "macros/filter-available-and-solved/README.md",
           "size": 800,
           "sha256": "51c9cd6d2ea7a95eb31bcb5c5436e2a126d62384f49892f440b2988022d60c40",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/filter-available-and-solved/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/filter-available-and-solved/README.md"
         },
         {
           "path": "macros/filter-available-and-solved/filter-available-and-solved.lua",
           "size": 1085,
           "sha256": "9f8c3afe01ae636625f5ff0a602a93d8b8aa2adc70c3797b1ad8169d9b5978c2",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/filter-available-and-solved/filter-available-and-solved.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/filter-available-and-solved/filter-available-and-solved.lua"
         }
       ],
       "versions": [
@@ -456,13 +456,13 @@
           "path": "macros/find-parking/README.md",
           "size": 4447,
           "sha256": "24b9cb30e8a6dcc74dfcea42e029b5987a43cb9b392690a8cb2a75291fc8d014",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/find-parking/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/find-parking/README.md"
         },
         {
           "path": "macros/find-parking/find-parking.lua",
           "size": 32714,
           "sha256": "b45bc64f4d0505860e3063c43ea30c31b934844e502786c33446422a8d84034e",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/find-parking/find-parking.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/find-parking/find-parking.lua"
         }
       ],
       "versions": [
@@ -528,13 +528,13 @@
           "path": "macros/find-words-in-name/README.md",
           "size": 4257,
           "sha256": "8100882a718e78e2534f11b1ba585d80e42b2dd87f55dd4227e8915caf6ce632",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/find-words-in-name/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/find-words-in-name/README.md"
         },
         {
           "path": "macros/find-words-in-name/find-words-in-name.lua",
           "size": 26246,
           "sha256": "b35c0fdc95c9b85e0a6811842c5a7a0c5bedb13fa58058c032aaf61c7cadc7f8",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/find-words-in-name/find-words-in-name.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/find-words-in-name/find-words-in-name.lua"
         }
       ],
       "versions": [
@@ -578,13 +578,13 @@
           "path": "macros/fix-owner-ids/README.md",
           "size": 1574,
           "sha256": "b8686256acdbe255d606ffbb9b3ea6163969cd64c09a5fdbd067edce8e9bfc81",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/fix-owner-ids/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/fix-owner-ids/README.md"
         },
         {
           "path": "macros/fix-owner-ids/fix-owner-ids.lua",
           "size": 2618,
           "sha256": "a3a3877d04282ebc1aa4e128451817dced627fe1070f94056c28a7c2ecd27cd8",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/fix-owner-ids/fix-owner-ids.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/fix-owner-ids/fix-owner-ids.lua"
         }
       ],
       "versions": [
@@ -661,13 +661,13 @@
           "path": "macros/gcdroid-export/README.md",
           "size": 6308,
           "sha256": "454e80c3a7720da2da862e2d536cb5b88ef6f9117c362f065f4e2b5f1d87ffec",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/gcdroid-export/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/gcdroid-export/README.md"
         },
         {
           "path": "macros/gcdroid-export/gcdroid-export.lua",
           "size": 27898,
           "sha256": "75ee42b0c7b9ac5f4c318ac65c10e8a6ac4ea85de68c6e9685123719f69c5433",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/gcdroid-export/gcdroid-export.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/gcdroid-export/gcdroid-export.lua"
         }
       ],
       "versions": [
@@ -732,13 +732,13 @@
           "path": "macros/gdak-export/README.md",
           "size": 4503,
           "sha256": "06ba103d8e5f247938703743ffc1ff4a64197893103690b0688fcc306ee922e0",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/gdak-export/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/gdak-export/README.md"
         },
         {
           "path": "macros/gdak-export/gdak-export.lua",
           "size": 24144,
           "sha256": "900ef58eace492769f8c9b9871acab824ee37eb21e83e6e8dea8388e09a76172",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/gdak-export/gdak-export.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/gdak-export/gdak-export.lua"
         }
       ],
       "versions": [
@@ -766,6 +766,66 @@
       ]
     },
     {
+      "id": "increment-usersort-current",
+      "folder": "macros/increment-usersort-current",
+      "name": "Increment User_sort (current cache)",
+      "author": "FriedrGo",
+      "version": "0.1",
+      "description": "Gives the selected cache the next free user_sort number (highest in the database + increment -default 1-).",
+      "requires_api": 3,
+      "permissions": [
+        "write"
+      ],
+      "network": [],
+      "headless": null,
+      "file": "macros/increment-usersort-current/increment-usersort-current.lua",
+      "readme": "macros/increment-usersort-current/README.md",
+      "page": "https://github.com/OpenSAK-Org/OpenSAK-Macros/tree/main/macros/increment-usersort-current",
+      "files": [
+        {
+          "path": "macros/increment-usersort-current/README.md",
+          "size": 994,
+          "sha256": "78513365d3713793eb1a4c50b3e2a976af0c52b4127421640b679a76dbe645b9",
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/increment-usersort-current/README.md"
+        },
+        {
+          "path": "macros/increment-usersort-current/SPEC.md",
+          "size": 3187,
+          "sha256": "43dc1639f2ca98af724602b600b43af9e9165a5438c387db1a44c003b59e8508",
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/increment-usersort-current/SPEC.md"
+        },
+        {
+          "path": "macros/increment-usersort-current/increment-usersort-current.lua",
+          "size": 1795,
+          "sha256": "0cce200a7d69c66866da7a179b89370a6eee2cea2716ee4602f4bdd1c24d4edc",
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/increment-usersort-current/increment-usersort-current.lua"
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.1",
+          "published": "2026-12-10T04:31:24Z",
+          "commit": "72169eda2b3b72f6910d744a523b6165ede0776d",
+          "requires_api": 3,
+          "permissions": [
+            "write"
+          ],
+          "network": [],
+          "size": 1795,
+          "sha256": "0cce200a7d69c66866da7a179b89370a6eee2cea2716ee4602f4bdd1c24d4edc",
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/increment-usersort-current/increment-usersort-current.lua"
+        }
+      ],
+      "published": "2026-12-10T04:31:24Z",
+      "updated": "2026-12-10T04:31:24Z",
+      "changelog": [
+        {
+          "version": "0.1",
+          "text": "first version"
+        }
+      ]
+    },
+    {
       "id": "jasmer-challenge",
       "folder": "macros/jasmer-challenge",
       "name": "Jasmer Challenge",
@@ -786,13 +846,13 @@
           "path": "macros/jasmer-challenge/README.md",
           "size": 1446,
           "sha256": "b4f178cc84d5f11c4c55783420778e03262031b223109bb4fbb7cbb2c54216e8",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/jasmer-challenge/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/jasmer-challenge/README.md"
         },
         {
           "path": "macros/jasmer-challenge/jasmer-challenge.lua",
           "size": 6975,
           "sha256": "97f0912eb91ce722bb624fe50209f953e83838b85b6ecab41c6d962688da9ccb",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/jasmer-challenge/jasmer-challenge.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/jasmer-challenge/jasmer-challenge.lua"
         }
       ],
       "versions": [
@@ -835,19 +895,19 @@
           "path": "macros/optimize-pqs/README.md",
           "size": 1244,
           "sha256": "6c3d08d66c867a9bb9c8afc7ad9367d40cbd39d59cbc548797cf74679ead37f2",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/optimize-pqs/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/optimize-pqs/README.md"
         },
         {
           "path": "macros/optimize-pqs/optimize-pqs.lua",
           "size": 7569,
           "sha256": "71fc658ffdc2bf196b18e389f53ccb339d3bb8d39152ce9ba81994e59a846660",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/optimize-pqs/optimize-pqs.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/optimize-pqs/optimize-pqs.lua"
         },
         {
           "path": "macros/optimize-pqs/screenshots/OptimizePQs.png",
           "size": 115454,
           "sha256": "4bae1fecfa08ff4a531146fd639c62f49ebfdfb2fab13ec3d24be974d0496e4c",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/optimize-pqs/screenshots/OptimizePQs.png"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/optimize-pqs/screenshots/OptimizePQs.png"
         }
       ],
       "versions": [
@@ -899,19 +959,19 @@
           "path": "macros/roadsheet/README.md",
           "size": 657,
           "sha256": "19c159772fac69538d6419ad30a70d18d39146fc9369d9196df4eb0c9a916483",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/roadsheet/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/roadsheet/README.md"
         },
         {
           "path": "macros/roadsheet/examples/roadsheet-example.png",
           "size": 41204,
           "sha256": "606d642dee9c27830f60814c76d1888ed36bb43a411b01627e3a67c86ad4cedd",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/roadsheet/examples/roadsheet-example.png"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/roadsheet/examples/roadsheet-example.png"
         },
         {
           "path": "macros/roadsheet/roadsheet.lua",
           "size": 12659,
           "sha256": "5cfe2f493afb142900edf4069ddea0f53fd06da32234bb3a96f10ff139661aa8",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/roadsheet/roadsheet.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/roadsheet/roadsheet.lua"
         }
       ],
       "versions": [
@@ -959,13 +1019,13 @@
           "path": "macros/set-owner-id/README.md",
           "size": 1591,
           "sha256": "d461f7e49e293a5b5cee304a2a8fc1165f26d09fc4b3854d7300e350a789a190",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/set-owner-id/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/set-owner-id/README.md"
         },
         {
           "path": "macros/set-owner-id/set-owner-id.lua",
           "size": 2462,
           "sha256": "0d83369287dcbbbb645b5503b5ae0a9c6e69719bff6535357824f9e215ac08f5",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/set-owner-id/set-owner-id.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/set-owner-id/set-owner-id.lua"
         }
       ],
       "versions": [
@@ -1031,13 +1091,13 @@
           "path": "macros/translate-hints/README.md",
           "size": 3964,
           "sha256": "73dd9bd8be66df132df99150d8239dd38704c0c2ed8de227d08185dbdcafb71d",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/translate-hints/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/translate-hints/README.md"
         },
         {
           "path": "macros/translate-hints/translate-hints.lua",
           "size": 20367,
           "sha256": "d678eaa8886defb23f0978d54e51af1095861b4380e0226e635dad185b33f7c3",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/translate-hints/translate-hints.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/translate-hints/translate-hints.lua"
         }
       ],
       "versions": [
@@ -1084,13 +1144,13 @@
           "path": "macros/update-elevation-current/README.md",
           "size": 2749,
           "sha256": "f8e18711600743806c0c818703ca7ff5328f0277b3cca5121991574c4b17599c",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/update-elevation-current/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/update-elevation-current/README.md"
         },
         {
           "path": "macros/update-elevation-current/update-elevation-current.lua",
           "size": 11702,
           "sha256": "5dbec667c51e1bb363c734c0af69214dff85b7e63f9c40151a468a7bc4d6b424",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/update-elevation-current/update-elevation-current.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/update-elevation-current/update-elevation-current.lua"
         }
       ],
       "versions": [
@@ -1143,13 +1203,13 @@
           "path": "macros/update-location-current/README.md",
           "size": 1814,
           "sha256": "c3e80ed77b6ea06e0bd9ff4c4b92edd417c69e5a1cfb69ec30ce8df0bbca77a1",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/update-location-current/README.md"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/update-location-current/README.md"
         },
         {
           "path": "macros/update-location-current/update-location-current.lua",
           "size": 9664,
           "sha256": "04e7041c1445ce9e327a774fd8b35bd2a89cd824089b2b96057504af3518432b",
-          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/6b26d4b3ca1243184cf193a34f5d17b97bfd5423/macros/update-location-current/update-location-current.lua"
+          "url": "https://raw.githubusercontent.com/OpenSAK-Org/OpenSAK-Macros/72169eda2b3b72f6910d744a523b6165ede0776d/macros/update-location-current/update-location-current.lua"
         }
       ],
       "versions": [
