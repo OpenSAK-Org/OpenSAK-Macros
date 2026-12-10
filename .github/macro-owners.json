@@ -10,6 +10,7 @@
   "fix-owner-ids": ["ianwok"],
   "gcdroid-export": ["nagisml"],
   "gdak-export": ["nagisml"],
+  "global-replace": ["FriedrGo"],
   "increment-usersort-current": ["FriedrGo"],
   "jasmer-challenge": ["JGaardDK"],
   "optimize-pqs": ["dstein766"],
