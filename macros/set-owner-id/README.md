@@ -34,5 +34,6 @@ from the OpenSAK database and re-imported from lab2gpx data.
 
 ## Changes
 
+- 1.2 — modificaction of Name line in macro header
 - 1.1 — add Headless item to header
 - 1.0 — first version
