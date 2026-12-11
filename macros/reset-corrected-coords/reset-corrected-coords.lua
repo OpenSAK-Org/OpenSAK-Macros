@@ -6,31 +6,33 @@
 -- Description: Delete corrected coordinates from all caches in the current filter. Converted from GSAK macro ResetCorrectedCoords.gsk by Kai Team
 -- Permissions: write
 
-local start_time
-local count
+local codes_corr = {}
 
-function roundDecimal(num, decimalPlaces)
-    local mult = 10^(decimalPlaces or 0)
-    return math.floor(num * mult + 0.5) / mult
+for c in opensak.caches{ fields = {"corrected"} } do
+    if c.corrected then codes_corr[#codes_corr + 1] = c.code end
 end
 
-if not opensak.confirm("Are you sure? This will clear the corrected coordinates of all caches in the current filter!") then return end
+if #codes_corr == 0 then
+    opensak.message("No caches in the current filter have corrected coordinates.")
+    return
+end
+
+if not opensak.confirm("Are you sure? This will clear all " .. #codes_corr .. " corrected coordinates in the current filter!") then return end
 
 local start_time = os.time()
 
-local numcodes = opensak.count()
-
 local count = opensak.transaction(function()
-    local n = 0
-    local p = opensak.progress("Removing corrected coordinates", numcodes)
-    for c in opensak.caches{ fields = {"corrected"} } do
-        if c.corrected then
-            opensak.clear_corrected(c.code)
-            n = n + 1
-            if not p:update(n, "Removing coorected coordinates on: " .. c.code) then 
-               break 
-            end   
+    local p = opensak.progress("Removing corrected coordinates", #codes_corr)
+    local n = #codes_corr
+    for i,code in ipairs(codes_corr) do
+        
+        opensak.clear_corrected(code)
+        
+        if not p:update(i, "Removing corrected coordinates on: " .. code) then 
+            n = i
+            break 
         end
+
     end
     p:close()
     return n
@@ -38,6 +40,7 @@ end)
 
 local elapsed_time = os.time()-start_time
 
-opensak.message(count .. " caches had their corrected coordinates cleared in " .. roundDecimal(elapsed_time,1) .. " seconds.", "Completed")
+opensak.message(count .. " caches had their corrected coordinates cleared in " .. elapsed_time .. " seconds.", "Completed")
+
 
 
