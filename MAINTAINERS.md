@@ -151,7 +151,7 @@ Format (`schema` 1; fields are only ever added, a breaking change raises
 | `schema`, `commit`, `generated` | format version; the `main` commit indexed and its date (UTC) |
 | `macros[]` | one entry per folder under `macros/` that has `<folder>/<folder>.lua` |
 | `.id`, `.folder`, `.file`, `.readme`, `.page` | folder name, paths in the repository, link to the folder on GitHub |
-| `.name`, `.author`, `.version`, `.description`, `.requires_api`, `.permissions`, `.network`, `.headless` | the header, read with OpenSAK's parser (`headless` stays null until OpenSAK's parser has a Headless key; v1.22.0 doesn't) |
+| `.name`, `.author`, `.version`, `.description`, `.requires_api`, `.permissions`, `.network`, `.headless` | the header, read with OpenSAK's parser (`headless` is false for `Headless: no`, else true) |
 | `.files[]` | every file in the folder: `path`, `size`, `sha256`, and a download `url` pinned to `commit` |
 | `.versions[]` | every version that was on `main`, newest first: `version`, `published` (date it first reached `main`), `commit`, `requires_api`, `permissions`, `network`, and `size`, `sha256`, `url` of the macro file |
 | `.published`, `.updated` | when the first and the current version reached `main` |

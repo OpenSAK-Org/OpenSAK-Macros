@@ -1,5 +1,5 @@
 # The OpenSAK commit whose src/opensak/macro/metadata.py (and the
 # deprecation.py it imports) the checks use to parse macro headers. Change it deliberately when the header rules change
 # in OpenSAK (see MAINTAINERS.md). The first line without "#" is used.
-# OpenSAK v1.22.0
-2f05c474b1dd7e688919c8f3070b8e2dec2b8be3
+# OpenSAK v1.23.0
+60f6803fe4d58ad0ff16fcd47a086f61c00fc193

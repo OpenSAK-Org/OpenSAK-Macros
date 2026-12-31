@@ -10,8 +10,8 @@ published, and every change is checked automatically.
 
 > Macros need OpenSAK 1.22.0 or newer. Each macro's header says which macro
 > API version it needs (`Requires-API`): API 4 or lower runs on OpenSAK
-> 1.22.0, API 5 needs 1.23.0 (in beta until it is released). The Macro
-> manager warns you if your OpenSAK is too old for a macro.
+> 1.22.0, API 5 needs 1.23.0. The Macro manager warns you if your OpenSAK is
+> too old for a macro.
 
 ## Using a macro
 
@@ -49,6 +49,7 @@ reading your caches:
 | `read-files` | Reads files or folders outside the macros folder |
 | `write-files` | Writes, moves or deletes files outside OpenSAK's temp folder (exports included) |
 | `open` | Opens files in their default app |
+| `read-clipboard` | Reads the clipboard (OpenSAK asks you first) |
 | `run-macros` | Runs other macro files |
 
 `Network` lists the web sites the macro contacts, if any.

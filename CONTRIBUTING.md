@@ -55,6 +55,7 @@ Use only these words, separated by commas or spaces:
 | `read-files` | reads files or folders outside the macros folder and OpenSAK's temp folder (a file the user picks in `choose_file()` doesn't count) |
 | `write-files` | writes, copies, moves or deletes files or folders outside OpenSAK's temp folder, exports included |
 | `open` | opens files in their default app with `opensak.open()` |
+| `read-clipboard` | reads the clipboard with `opensak.get_clipboard()` (needs `Requires-API: 5`) |
 | `run-macros` | runs other macro files with `opensak.run_macro()` |
 | `none` | needs none of the above |
 
@@ -78,7 +79,7 @@ people have installed, not only on a beta. Each API version needs:
 | `Requires-API` | OpenSAK |
 |---|---|
 | `4` or lower | 1.22.0 or newer — the first stable release with macros |
-| `5` | 1.23.0 or newer (in beta until 1.23.0 is released) |
+| `5` | 1.23.0 or newer |
 
 Later API versions only add to the API, so a macro written for API 4 keeps
 working in later releases. Declare the **lowest** version your macro really
@@ -87,9 +88,8 @@ on a newer OpenSAK. The Lua API reference (F1 in OpenSAK's macro editor,
 or [docs/macros/api.md](https://github.com/OpenSAK-Org/OpenSAK/blob/main/docs/macros/api.md))
 says which API version added each function.
 
-Some functions are only in beta builds until a stable release has them;
-until v1.23.0 that is `opensak.get_url()` (and so the `Network` header). A
-macro that uses one works only for people running a beta.
+Newer functions are only in beta builds until a stable release has them. A
+macro that needs one can be published here once that release is out.
 
 ## Automatic checks
 
@@ -104,10 +104,9 @@ Every pull request is checked automatically. The check fails if:
   its macro folder (a removal also removes its owner entry, see
   [Removing your macro](#removing-your-macro))
 - `Requires-API` is higher than the newest stable OpenSAK release has
-  (right now only a warning, until OpenSAK 1.23.0 is released)
 
 It also warns, without failing, when the macro uses a function that is only
-in beta builds, or declares `Network` while `opensak.get_url()` is beta-only.
+in beta builds.
 
 One macro per pull request keeps review simple. To submit two macros, open two
 pull requests.

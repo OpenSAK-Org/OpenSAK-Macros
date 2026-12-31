@@ -29,8 +29,8 @@ truth.
   the macro uses.
 - Macros here must run on the **stable** OpenSAK release (see
   [Which OpenSAK version](CONTRIBUTING.md#which-opensak-version)). Don't
-  use a function that only a beta has unless the user agrees that the macro
-  then only works for beta users.
+  use a function that only a beta has: the check fails if `Requires-API` is
+  higher than the stable release has.
 - The sections after the function list in api.md matter as much as the
   functions: *Filter keys*, *Forms*, *Cache fields*, *Database tables for
   macros*, *Changing caches*, *Web sites* and *Macro header*.
@@ -65,8 +65,6 @@ with one line per version.
 - `Permissions`: comma-separated words from
   [the list in CONTRIBUTING.md](CONTRIBUTING.md#permissions), or `none`.
   Declare everything the code *can* do, not just what it usually does.
-  (OpenSAK 1.23 adds `read-clipboard` for `opensak.get_clipboard()`; until
-  CONTRIBUTING.md lists it, the repository check doesn't accept it.)
 - `Network`: only if the macro calls `opensak.get_url()` — plain host names,
   comma-separated, no `https://`, paths or ports.
 - `Headless: no` when the macro shows dialogs. From OpenSAK 1.23,
