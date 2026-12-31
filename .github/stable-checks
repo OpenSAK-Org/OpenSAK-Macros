@@ -8,4 +8,4 @@
 #           functions are still warnings
 # The first line without "#" is used. Switch to "error" when opensak-ref is
 # moved to a new stable release.
-warn
+error
